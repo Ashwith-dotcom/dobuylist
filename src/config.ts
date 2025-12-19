@@ -1,0 +1,3 @@
+export const SUPABASE_URL = 'https://rxkhhxylvsacbpuxwvgx.supabase.co';
+export const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ4a2hoeHlsdnNhY2JwdXh3dmd4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTczOTE4ODEsImV4cCI6MjA3Mjk2Nzg4MX0.zsYgSkLYaDPP8M5nNnQnrdwcdNaSNDPUcTHfAHvOsQk';
+export const BUY_IMAGES_BUCKET = 'buy-images';

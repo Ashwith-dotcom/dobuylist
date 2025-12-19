@@ -1,0 +1,20 @@
+pluginManagement {
+    includeBuild("../node_modules/@react-native/gradle-plugin")
+}
+plugins {
+    id("com.facebook.react.settings")
+}
+
+dependencyResolutionManagement {
+    repositories {
+        mavenCentral()
+        google()
+        maven { url "https://notifee-repo.s3.amazonaws.com/maven" }
+    }
+}
+extensions.configure(com.facebook.react.ReactSettingsExtension) { ex ->
+    ex.autolinkLibrariesFromCommand()
+}
+rootProject.name = 'dobuylist'
+include ':app'
+includeBuild('../node_modules/@react-native/gradle-plugin')
